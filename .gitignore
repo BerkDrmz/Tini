@@ -1,0 +1,23 @@
+.build/
+dist/
+.DS_Store
+artifacts/
+*.xcodeproj/
+.swiftpm/
+.serena/
+__pycache__/
+.env
+.env.*
+*.xcuserstate
+*.xcuserdatad/
+*.trace/
+*.csv
+*.log
+*.zip
+*.app/
+# Yerel incelemeler ve kişisel çalışma dosyaları
+/docs/
+/NEEDLE-INCELEME.md
+/TINI-GELISTIRME-PROMPTU.md
+/scripts/lock-test.sh
+/scripts/snapshot.sh

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>Tını</string>
+	<key>CFBundleExecutable</key>
+	<string>Tini</string>
+	<key>CFBundleIconFile</key>
+	<string>Tini</string>
+	<key>CFBundleIdentifier</key>
+	<string>studio.tini.mac</string>
+	<key>CFBundleName</key>
+	<string>Tını</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.4.42</string>
+	<key>CFBundleVersion</key>
+	<string>48</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSAppleEventsUsageDescription</key>
+	<string>Tını, Spotify veya Apple Music’te çalan şarkıyı plak görünümünde ve kilit ekranında göstermek ve çalmayı kontrol etmek için erişim ister.</string>
+	<key>NSAudioCaptureUsageDescription</key>
+	<string>Tını, sözleri otomatik hizalamak ve ışıkları müziğe uydurmak için sistem sesini bu Mac’te analiz eder.</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSPrincipalClass</key>
+	<string>NSApplication</string>
+	<key>NSScreenCaptureUsageDescription</key>
+	<string>Tını, şarkı sözlerini otomatik hizalamak ve ışıkları ritimle eşleştirmek için çalan uygulamanın sesini analiz eder. Ses veya ekran görüntüsü dosyaya kaydedilmez.</string>
+</dict>
+</plist>
