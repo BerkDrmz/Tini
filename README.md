@@ -2,6 +2,28 @@
 
 Tını, Spotify ve Apple Music ile çalışan bir macOS menü çubuğu uygulaması. Dönen plak, albüm kapağı, ritim ışıkları ve zamanlı sözleri masaüstünde veya desteklenen Mac’lerin kilit ekranında gösterir. Oynatmayı bağlı müzik uygulaması yönetir.
 
+[**Apple Silicon için indir**](https://github.com/BerkDrmz/Tini/releases/latest) · [Kurulum](#kaynaktan-kurulum) · [Vokal senkronu](#vokale-göre-fark-nasıl-ölçülüyor)
+
+![Turuncu ışıklarla aydınlatılan pikap, günbatımı kapağı ve oynatma kontrolleri](screenshots/pikap.jpg)
+
+## Tını’dan görüntüler
+
+| Satır görünümü | Yıldızlar |
+| --- | --- |
+| [![Kapak yanında vurgulanan şarkı sözleri](screenshots/satirlar.jpg)](screenshots/satirlar.jpg) | [![Günbatımı üzerinde kelimeleri birleştiren takımyıldız](screenshots/yildizlar.jpg)](screenshots/yildizlar.jpg) |
+| Etkin satır öne çıkar. | Söylenen kelimeler ekranda birbirine bağlanır. |
+
+<details>
+<summary>Ritim Işığı ayarlarını göster</summary>
+
+<br>
+
+<img src="screenshots/ritim-isigi.jpg" width="680" alt="Ritim Işığı ayarlarında çizgi, kenar, köşe ve yan ışık seçenekleri">
+
+</details>
+
+Görüntüler 0.4.43 geliştirme sürümündeki görünümlerden, örnek kapak ve sözlerle alındı. Kilit ekranı sahneleri uygulamanın test penceresinde gösterildi.
+
 ## Kaynaktan kurulum
 
 macOS 14 veya üzeri, Swift ve güncel bir Xcode kurulumu gerekir. Uygulamaya özel ses yakalama macOS 14.2 ve üzerinde kullanılabilir. İlk derlemede SwiftPM bağımlılıkları indirir.
